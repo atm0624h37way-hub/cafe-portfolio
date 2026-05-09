@@ -1,0 +1,34 @@
+@import "tailwindcss";
+
+/* カフェのカラーパレット */
+:root {
+  --background: #FAF7F2;
+  --foreground: #2C1810;
+}
+
+/* カスタムテーマカラーの定義 */
+@theme {
+  --color-cafe-dark: #2C1810;
+  --color-cafe-brown: #6B4226;
+  --color-cafe-accent: #C8956C;
+  --color-cafe-cream: #FAF7F2;
+  --color-cafe-light: #EDE0CC;
+  --font-display: var(--font-cormorant);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+}
+
+/* スムーズスクロール */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-geist-sans), Arial, Helvetica, sans-serif;
+}
